@@ -12,7 +12,7 @@ output:
 
 ## About Me
 
-I am an Associate Professor of Political Science (pre-tenure) at [Hunter College, CUNY](https://www.hunter.cuny.edu/){target="_blank"}. Prior to this, I was an Assistant Professor at the University of Tennessee, Knoxville.
+I am an Associate Professor of Political Science at [Hunter College, CUNY](https://www.hunter.cuny.edu/){target="_blank"}. Prior to this, I was an Assistant Professor at the University of Tennessee, Knoxville.
 
 I earned my Ph.D. (2020) and M.A. (2017) in Political Science from the University of North Carolina at Chapel Hill, focusing on American politics and political methodology. 
 
